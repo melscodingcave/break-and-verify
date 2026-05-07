@@ -1,0 +1,11 @@
+{
+  "$schema": "https://specflow.org/specflow-default.json",
+  "bindingCulture": {
+    "language": "en-US"
+  },
+  "stepAssemblies": [
+    {
+      "assembly": "BreakAndVerify"
+    }
+  ]
+}
