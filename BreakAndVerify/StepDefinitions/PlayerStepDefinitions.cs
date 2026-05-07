@@ -1,8 +1,8 @@
-﻿using NUnit.Framework;
-using System.Net;
+﻿using System.Net;
 using System.Net.Http.Json;
 using System.Text.Json;
 using TechTalk.SpecFlow;
+#nullable disable
 
 namespace BreakAndVerify.StepDefinitions
 {
