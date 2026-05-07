@@ -44,6 +44,19 @@ namespace BreakAndVerify.Hooks
                 await client.DeleteAsync($"/api/players/{id}");
             }
 
+            // Clean up match test players
+            if (_scenarioContext.ContainsKey("PlayerOneId"))
+            {
+                var id = _scenarioContext["PlayerOneId"];
+                await client.DeleteAsync($"/api/players/{id}");
+            }
+
+            if (_scenarioContext.ContainsKey("PlayerTwoId"))
+            {
+                var id = _scenarioContext["PlayerTwoId"];
+                await client.DeleteAsync($"/api/players/{id}");
+            }
+
             client.Dispose();
         }
     }
